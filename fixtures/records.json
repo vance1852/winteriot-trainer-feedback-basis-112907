@@ -1,0 +1,143 @@
+{
+  "trials": {
+    "T1": {
+      "marker": 3,
+      "direction": "down",
+      "span": [
+        0,
+        6
+      ],
+      "stance": "s1",
+      "band": [
+        1,
+        3
+      ]
+    },
+    "T2": {
+      "marker": 3,
+      "direction": "up",
+      "span": [
+        6,
+        12
+      ],
+      "stance": "s2",
+      "band": [
+        1,
+        3
+      ]
+    }
+  },
+  "axes": {
+    "s1": {
+      "left": "slope-west",
+      "right": "slope-east",
+      "zero": 2
+    },
+    "s2": {
+      "left": "slope-east",
+      "right": "slope-west",
+      "zero": 4
+    }
+  },
+  "events": [
+    {
+      "device": "L",
+      "kind": "sample",
+      "trial": "T1",
+      "stance": "s1",
+      "marker": 3,
+      "span": [
+        2,
+        5
+      ],
+      "value": [
+        5,
+        6
+      ]
+    },
+    {
+      "device": "R",
+      "kind": "sample",
+      "trial": "T1",
+      "stance": "s1",
+      "marker": 3,
+      "span": [
+        2,
+        3
+      ],
+      "value": [
+        1,
+        2
+      ]
+    },
+    {
+      "device": "display",
+      "kind": "offered",
+      "trial": "T1",
+      "cue": "C1",
+      "at": 4
+    },
+    {
+      "device": "mat",
+      "kind": "reset",
+      "stance": "s2",
+      "at": 6
+    },
+    {
+      "device": "L",
+      "kind": "sample",
+      "trial": "T2",
+      "stance": "s2",
+      "marker": 3,
+      "span": [
+        7,
+        10
+      ],
+      "value": [
+        6,
+        7
+      ]
+    },
+    {
+      "device": "display",
+      "kind": "shown",
+      "trial": "T1",
+      "cue": "C1",
+      "at": 5,
+      "received": 8
+    },
+    {
+      "device": "R",
+      "kind": "sample",
+      "trial": "T1",
+      "stance": "s1",
+      "marker": 3,
+      "span": [
+        3,
+        5
+      ],
+      "value": [
+        1,
+        2
+      ],
+      "received": 9
+    }
+  ],
+  "rules": {
+    "pairMinTicks": 2,
+    "manualQuiet": [
+      [
+        5,
+        7
+      ]
+    ],
+    "limitPerTrial": 1
+  },
+  "offers": [
+    {
+      "kind": "coach-confirm",
+      "trial": "T2",
+      "at": 8
+    }
+  ]
+}
