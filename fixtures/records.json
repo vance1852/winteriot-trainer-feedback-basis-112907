@@ -133,6 +133,12 @@
     ],
     "limitPerTrial": 1
   },
+  "course": {
+    "mountainSide": "slope-west",
+    "requiresToAdvance": 2,
+    "intent": "mountain-loading",
+    "priorConfirmed": 1
+  },
   "offers": [
     {
       "kind": "coach-confirm",
