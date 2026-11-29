@@ -1,0 +1,14 @@
+{
+  "name": "ski-mat-feedback",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "室内滑雪训练垫本地联调：合成脚片、姿态参照与教学方案的反馈引擎",
+  "engines": {
+    "node": ">=24.22.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node index.mjs"
+  }
+}

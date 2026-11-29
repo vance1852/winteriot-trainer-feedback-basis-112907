@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "savedAt": "2026-11-29T17:56:48.546Z",
+  "course": {
+    "mountainSide": "slope-west",
+    "requiresToAdvance": 2,
+    "intent": "mountain-loading",
+    "priorConfirmed": 1
+  },
+  "rules": {
+    "pairMinTicks": 2,
+    "manualQuiet": [
+      [
+        5,
+        7
+      ]
+    ],
+    "limitPerTrial": 1
+  },
+  "snapshot": {
+    "nowTick": 10,
+    "resets": [
+      {
+        "stance": "s2",
+        "at": 6
+      }
+    ],
+    "trials": {
+      "T1": {
+        "span": [
+          0,
+          6
+        ],
+        "stance": "s1",
+        "marker": 3,
+        "started": true,
+        "startBasis": "pair",
+        "missingFeet": [],
+        "sampleCount": {
+          "L": 1,
+          "R": 2,
+          "backfilled": 1
+        },
+        "pair": {
+          "L": [
+            2,
+            5
+          ],
+          "R": [
+            3,
+            5
+          ],
+          "backfilled": true
+        },
+        "cues": [
+          {
+            "kind": "offered",
+            "cue": "C1",
+            "status": "shown",
+            "offeredAt": 4,
+            "shownAt": 5,
+            "lateEvidence": true,
+            "engineVerdict": {
+              "status": "no-comparable-pair",
+              "reason": "相容站姿/同窗/最少重叠不足"
+            }
+          }
+        ],
+        "resetSeen": null,
+        "anomalies": [
+          {
+            "code": "late-backfill-record-only",
+            "detail": {
+              "device": "R",
+              "arrivalTick": 9,
+              "windowClosedAt": 6
+            }
+          }
+        ]
+      },
+      "T2": {
+        "span": [
+          6,
+          12
+        ],
+        "stance": "s2",
+        "marker": 3,
+        "started": true,
+        "startBasis": "single-foot",
+        "missingFeet": [
+          "R"
+        ],
+        "sampleCount": {
+          "L": 1,
+          "R": 0,
+          "backfilled": 0
+        },
+        "pair": null,
+        "cues": [
+          {
+            "kind": "coach-confirm",
+            "cue": "coach-confirm",
+            "status": "manual-handoff",
+            "offeredAt": 8,
+            "shownAt": null,
+            "lateEvidence": false,
+            "engineVerdict": "需要教练人工继续接手"
+          }
+        ],
+        "resetSeen": 6,
+        "anomalies": []
+      }
+    },
+    "ingestedCount": 8
+  },
+  "tally": {
+    "priorConfirmed": 1,
+    "earned": [
+      "T1"
+    ],
+    "rejected": [
+      {
+        "trialId": "T2",
+        "reasons": [
+          "reversed-posture-not-comparable",
+          "missing-R-sample"
+        ],
+        "reversed": true
+      }
+    ],
+    "count": 2,
+    "requiresToAdvance": 2,
+    "unlocked": true,
+    "decisions": [
+      {
+        "trialId": "T1",
+        "reversed": false,
+        "eligible": true,
+        "reasons": [],
+        "pair": {
+          "mountainSample": {
+            "device": "L",
+            "kind": "sample",
+            "trial": "T1",
+            "stance": "s1",
+            "marker": 3,
+            "span": [
+              2,
+              5
+            ],
+            "value": [
+              5,
+              6
+            ],
+            "arrivalTick": 5,
+            "late": false
+          },
+          "valleySample": {
+            "device": "R",
+            "kind": "sample",
+            "trial": "T1",
+            "stance": "s1",
+            "marker": 3,
+            "span": [
+              3,
+              5
+            ],
+            "value": [
+              1,
+              2
+            ],
+            "received": 9,
+            "arrivalTick": 9,
+            "late": true
+          },
+          "diff": 4,
+          "outsideBand": true
+        },
+        "mountain": "L",
+        "valley": "R"
+      },
+      {
+        "trialId": "T2",
+        "reversed": true,
+        "eligible": false,
+        "reasons": [
+          "reversed-posture-not-comparable",
+          "missing-R-sample"
+        ],
+        "pair": null,
+        "mountain": "R",
+        "valley": "L"
+      }
+    ]
+  }
+}
